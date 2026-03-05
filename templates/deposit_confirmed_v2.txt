@@ -1,0 +1,16 @@
+BitDiamond — Deposit Confirmed
+
+Hi {{username}},
+
+We’ve received your deposit and it is now available in your BitDiamond wallet.
+
+Receipt
+- Amount: {{amount}} {{currency}}
+- Network: {{chain}}
+- Sender address: {{tx_address}}
+
+Open Casino: {{site_url}}
+View Wallet: {{site_url}}/wallet
+
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

@@ -1,0 +1,16 @@
+BitDiamond — Security Alert
+
+Hi {{username}},
+
+A new login was detected on your account. If this wasn’t you, secure your account now.
+
+Details
+- IP: {{ip_address}}
+- Device: {{device}}
+- Location: {{location}}
+
+Secure Account: {{site_url}}/security
+Review Sessions: {{site_url}}/account/sessions
+
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

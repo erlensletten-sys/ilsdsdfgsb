@@ -1,0 +1,15 @@
+BitDiamond — Withdrawal Sent
+
+Hi {{username}},
+
+Your withdrawal has been broadcast to the network. Confirmations may take time depending on the chain.
+
+Transaction
+- Amount: {{amount}} {{currency}}
+- Network: {{chain}}
+- TX hash: {{tx_hash}}
+
+View Transaction: {{site_url}}/tx/{{tx_hash}}
+Wallet: {{site_url}}/wallet
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

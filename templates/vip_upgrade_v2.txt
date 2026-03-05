@@ -1,0 +1,10 @@
+BitDiamond — VIP Upgrade
+
+Congratulations {{username}},
+
+You’ve been upgraded to {{vip_level}}. Your new perks are now active.
+
+View VIP Perks: {{site_url}}/vip
+Promotions: {{site_url}}/promotions
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

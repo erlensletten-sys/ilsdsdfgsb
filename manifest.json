@@ -1,0 +1,62 @@
+{
+  "brand": "BitDiamond",
+  "version": "v2-illustrated",
+  "placeholders": {
+    "logo_url": "https://YOUR-CDN/bitdiamond/diamond.png",
+    "hero_url": "https://YOUR-CDN/bitdiamond/hero.png-or-hero.svg",
+    "divider_url": "https://YOUR-CDN/bitdiamond/divider.svg"
+  },
+  "templates": [
+    {
+      "id": "deposit_confirmed_v2",
+      "html": "templates/deposit_confirmed_v2.html",
+      "text": "templates/deposit_confirmed_v2.txt"
+    },
+    {
+      "id": "withdrawal_requested_v2",
+      "html": "templates/withdrawal_requested_v2.html",
+      "text": "templates/withdrawal_requested_v2.txt"
+    },
+    {
+      "id": "withdrawal_completed_v2",
+      "html": "templates/withdrawal_completed_v2.html",
+      "text": "templates/withdrawal_completed_v2.txt"
+    },
+    {
+      "id": "login_alert_v2",
+      "html": "templates/login_alert_v2.html",
+      "text": "templates/login_alert_v2.txt"
+    },
+    {
+      "id": "password_reset_v2",
+      "html": "templates/password_reset_v2.html",
+      "text": "templates/password_reset_v2.txt"
+    },
+    {
+      "id": "vip_upgrade_v2",
+      "html": "templates/vip_upgrade_v2.html",
+      "text": "templates/vip_upgrade_v2.txt"
+    },
+    {
+      "id": "bonus_credited_v2",
+      "html": "templates/bonus_credited_v2.html",
+      "text": "templates/bonus_credited_v2.txt"
+    },
+    {
+      "id": "kyc_approved_v2",
+      "html": "templates/kyc_approved_v2.html",
+      "text": "templates/kyc_approved_v2.txt"
+    }
+  ],
+  "assets": [
+    "assets/diamond.png",
+    "assets/hero.svg",
+    "assets/divider.svg",
+    "assets/icon-shield.svg",
+    "assets/icon-wallet.svg"
+  ],
+  "notes": [
+    "Email clients typically require absolute URLs for images. Replace {{logo_url}}, {{hero_url}}, {{divider_url}}.",
+    "All styles are inline for compatibility. Layout uses tables."
+  ]
+}

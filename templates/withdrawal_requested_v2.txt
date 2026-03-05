@@ -1,0 +1,14 @@
+BitDiamond — Withdrawal Requested
+
+Hi {{username}},
+
+We’ve received your withdrawal request. We’ll notify you as soon as it’s broadcast to the network.
+
+Request
+- Amount: {{amount}} {{currency}}
+- Network: {{chain}}
+- Destination address: {{tx_address}}
+
+View Wallet: {{site_url}}/wallet
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

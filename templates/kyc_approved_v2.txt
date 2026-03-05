@@ -1,0 +1,11 @@
+BitDiamond — Verification Approved
+
+Hi {{username}},
+
+Your verification status is now: {{kyc_status}}.
+Your account is fully enabled.
+
+Account: {{site_url}}/account
+Casino: {{site_url}}
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN

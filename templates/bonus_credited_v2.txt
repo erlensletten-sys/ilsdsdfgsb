@@ -1,0 +1,13 @@
+BitDiamond — Bonus Credited
+
+Hi {{username}},
+
+Your bonus has been credited and is ready to use.
+
+Bonus
+- Amount: {{bonus_amount}} {{currency}}
+
+Claim & Play: {{site_url}}/promotions
+Casino: {{site_url}}
+Support: {{support_email}}
+© {{year}} BitDiamond.WIN
